@@ -1,25 +1,19 @@
-# Heyyyy, I'm Dean Davidson :wave:
+# Heyyyy, I’m Dean Davidson 👋
 
-I’m a **Lead Infrastructure Engineer** based in Manchester, UK. With a background in **operational delivery** and **software development**, I now focus on **infrastructure and DevOps**. As part of the **LGBTQ+ community** :rainbow:, I value inclusion, visibility, and making tech a better place for everyone.  
+**Lead Infrastructure Engineer** · Manchester, UK · he/him
 
+I’m originally from Scotland and now based in Manchester. I started in operational delivery, moved into software development, and now work in infrastructure and DevOps. I still get happily sidetracked by a good .NET problem.
 
-## :smile: About Me
+![](./fairy-lights.svg)
 
-- :man_technologist: My pronouns are **He/Him/His**
-- :scotland: I'm originally from **Scotland**  
+## Usually found working on
 
+- **Terraform and AWS** — the infrastructure an app needs to run.
+- **GitLab CI/CD** — turning build and deploy jobs into something the next project can reuse.
+- **C# and .NET** — building APIs and reusable Blazor components.
 
-## :hammer_and_wrench: Technologies
+🏳️‍🌈 I’m part of the LGBTQ+ community. Visibility matters to me, and I want more people to feel at home in tech.
 
-- **Languages:** C#, JavaScript, PHP, Bash  
-- **Tools & Platforms:** Terraform, Docker, GitLab CI, GitHub Actions, AWS, Vault, Artifactory  
-- **Focus Areas:** Full-Stack Development, Infrastructure as Code, CI/CD, Cloud, Automation  
-
-
-## :link: Connect with Me
-
-You can find me across the web here:
-
-- [x](https://x.com/itsdeandavidson)
-- [discord](https://discordapp.com/users/484709514374021133)
-- [last.fm](https://last.fm/user/itsdeandavidson)
+[Say hi on X](https://x.com/itsdeandavidson) · [Find me on Discord](https://discordapp.com/users/484709514374021133) · [See what I’m listening to](https://last.fm/user/itsdeandavidson)
+---
+🎄 Merry Christmas! May your pipelines be green and the only queue be for mince pies.
