@@ -1,10 +1,10 @@
 # Heyyyy, I’m Dean Davidson 👋
 
+![](./fairy-lights.svg)
+
 **Lead Infrastructure Engineer** · Manchester, UK · he/him
 
 I’m originally from Scotland and now based in Manchester. I started in operational delivery, moved into software development, and now work in infrastructure and DevOps. I still get happily sidetracked by a good .NET problem.
-
-![](./fairy-lights.svg)
 
 ## Usually found working on
 
@@ -14,6 +14,6 @@ I’m originally from Scotland and now based in Manchester. I started in operati
 
 🏳️‍🌈 I’m part of the LGBTQ+ community. Visibility matters to me, and I want more people to feel at home in tech.
 
-[Say hi on X](https://x.com/itsdeandavidson) · [Find me on Discord](https://discordapp.com/users/484709514374021133) · [See what I’m listening to](https://last.fm/user/itsdeandavidson)
----
+__[Say hi on X](https://x.com/itsdeandavidson) · [Find me on Discord](https://discordapp.com/users/484709514374021133) · [See what I’m listening to](https://last.fm/user/itsdeandavidson)__
+
 🎄 Merry Christmas! May your pipelines be green and the only queue be for mince pies.
